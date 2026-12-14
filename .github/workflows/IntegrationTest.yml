@@ -26,10 +26,6 @@ jobs:
       localregistry: "https://github.com/ITensor/ITensorRegistry.git"
       pkgs: |
         [
-              "BlockSparseArrays",
               "ITensors",
-              "NDTensors",
-              "NamedDimsArrays",
-              "TensorAlgebra",
-              "UnallocatedArrays"
+              "NDTensors"
             ]
